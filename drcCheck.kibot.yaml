@@ -1,0 +1,68 @@
+kibot:
+  version: 1
+
+preflight:
+  check_zone_fills: true
+  erc: false
+  drc: true
+  # filters:
+  #   - filter: "Do not worry about libs"
+  #     error: 'lib_footprint_issues'
+  #     regex: '\d\d_MVP'
+
+outputs:
+  - name: 'bom_xlsx'
+    comment: "Generating BOM"
+    type: bom
+    dir: output/BoM
+    options: &bom_options
+      xlsx:
+        datasheet_as_link: MFP
+        title: 'KiBom example'
+        columns:
+          - Row
+          - References
+          - Quantity Per PCB
+          - field: Value
+          - field: Mfg
+            name: Manufacturer
+          - field: MfgPN
+            name: MFGPN
+      normalize_values: true
+  
+  - name: 'pdf_schematic'
+    comment: "Schematic in PDF form"
+    type: pdf_sch_print
+    dir: output/Schematic
+
+  - name: gerbers
+    comment: "Fab files"
+    type: gerber
+    dir: output/Gerbers
+    layers:
+      - copper
+      - Edge.Cuts
+      - F.SilkS
+      - B.SilkS
+      - F.Mask
+      - B.Mask
+      - F.Paste
+      - B.Paste
+      - F.Fab
+      - Dwgs.User
+
+  - name: drill
+    comment: Drill files
+    type: excellon
+    dir: output/Gerbers
+
+  - name: step file
+    comment: step file for internal CAD
+    type: step
+    dir: output/cad
+
+  - name: 3d rendering
+    comment: 3d rendering for reference
+    type: render_3d
+    dir: outuput/rendering
+    

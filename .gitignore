@@ -1,0 +1,45 @@
+# Temp files
+*.000
+*.bak
+*.bck
+*.kicad-pcb-bak
+*.kicad-sch-bak
+*-backups
+*.kicad_prl
+*.sch-bak
+*~
+*_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+
+
+# Netlist files
+*.net
+
+# Autorouter stuff (freeroute)
+*.dns
+*.ses
+
+# Exported stuff for fabs
+*.xml
+*.csv
+*.zip
+*.gbr
+*.drl
+*.gbrjob
+*.log
+
+
+# Lock files
+~*.lck
+\#*\#
+
+
+# Ignore any gitignores below the root one
+*/.gitignore
+
+
+# anything in the archive folder should be ignored as well
+archive/*

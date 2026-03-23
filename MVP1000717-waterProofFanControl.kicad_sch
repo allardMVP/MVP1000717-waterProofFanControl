@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2a4fa482-1a74-4a31-9db3-c036e65cca5a")
+	(paper "A4")
+	(title_block
+		(rev "${MVP_REV}")
+		(company "MVP Robotics")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,375 @@
+kibot:
+  version: 1
+
+preflight:
+  check_zone_fills: true
+  update_pcb_characteristics: true
+  erc: false
+  drc: true
+
+filters:
+  - name: sep_pins
+    comment: "Trying to make a test point report."
+    type: separate_pins
+globals:
+  output: '%f_Rev-%r_%i.%x'
+
+outputs:
+  - name: 'Design Report'
+    comment: "Report"
+    type: report
+    dir: output
+
+  - name: 'Pick and Place'
+    comment: "Pick and place text file."
+    type: position
+    dir: output/cad
+    options:
+      format: 'ASCII'
+      units: 'millimeters'
+
+  - name: 'bom_xlsx'
+    comment: "Generating BOM"
+    type: bom
+    dir: output
+    options:
+      group_fields:
+          - MfgPN
+          - Value
+      ignore_dnf: true
+      units: 'millimeters'
+      xlsx:
+        datasheet_as_link: Datasheet
+        generate_dnf: true
+        title: 'MVP BOM'
+        logo: '${MVP_TEMPLATES}/mvp-logo.png'
+        logo_scale: 0.6
+      columns:
+        - Row
+        - Description
+        - References
+        - Quantity Per PCB
+        - field: Value
+        - field: Mfg
+          name: Manufacturer
+          comment: Preferred manufacturer
+        - field: MfgPN
+          name: Manufacturer PN
+          comment: Manufacturer part number
+        - field: AlternateMfg
+          name: Substitute Manufacturer
+          comment: Alternate manufacturer that may be used if the preferred one is not available.
+        - field: AlternatePn
+          name: SubstitutePN
+          comment: Alternate part numbers that maybe susbtituted if the specified one is not available.
+      normalize_values: true
+  
+  - name: 'pdf_schematic'
+    comment: "Schematic in PDF form"
+    type: pdf_sch_print
+    dir: output
+
+  - name: gerbers
+    comment: "Fab files"
+    type: gerber
+    dir: output/Gerbers
+    layers:
+      - copper
+      - Edge.Cuts
+      - F.SilkS
+      - B.SilkS
+      - F.Mask
+      - B.Mask
+      - F.Paste
+      - B.Paste
+      - F.Fab
+      - B.Fab
+      - User.Drawings
+
+  - name: gerberDrawing
+    comment: "PDF Drawing of the gerbers for those who can't open them"
+    type: pcb_print
+    dir: output
+    options:
+      output: '%f_Rev-%r-GerberPlots.%x'
+      drill_marks: 'full'
+      via_color: '#D0D0D0'
+      colored_pads: false
+      pages:
+        - sheet: 'Copper %ln'
+          title: '+_copper_%ln'
+          repeat_layers: 'copper'
+          repeat_for_layer: 'F.Cu'
+          monochrome: true
+          holes_color: '#909090'
+          layers:
+            - layer: F.Cu
+              color: '#000000'
+            - layer: Edge.Cuts
+        - sheet: '%ln'
+          title: '+_layer_%ln'
+          repeat_layers:
+            - 'F.Mask'
+            - 'B.Mask'
+            - 'F.Silkscreen'
+            - 'B.Silkscreen'
+          repeat_for_layer: 'F.Mask'
+          monochrome: true
+          holes_color: '#909090'
+          layers:
+            - layer: F.Mask
+              color: '#000000'
+            - layer: Edge.Cuts
+
+  - name: drill
+    comment: Drill files
+    type: excellon
+    dir: output/Gerbers
+    options:
+      report: '%f_Rev-%r-%i.%x'
+
+  - name: Fab drawing
+    comment: Drawing for Fab
+    type: pcb_print
+    dir: output
+    options:
+      output: '%f_Rev-%r-FabricationDrawing.%x'
+      drill_marks: 'full'
+      via_color: '#D0D0D0'
+      colored_pads: false
+      pages:
+        - sheet: Fabrication
+          title: Fabrication Drawing
+          colored_holes: true
+          holes_color: '#909090'
+          layer_var: 'Fab drawing'
+          layers:
+            - layer: F.Cu
+              color: '#FFFFFF'
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: User.Comments
+              color: '#808080'
+            - layer: User.Drawings
+              color: '#000000'
+          monochrome: false
+
+  - name: Assembly
+    comment: Drawing for assembly how
+    type: pcb_print
+    dir: output
+    options:
+      output: '%f_Rev-%r-AssemblyDrawing.%x'
+      drill_marks: 'full'
+      via_color: '#D0D0D0'
+      colored_pads: false
+      realistic_solder_mask: true
+      pages:
+        - sheet: Fabrication
+          title: Fabrication Drawing
+          colored_holes: true
+          holes_color: '#909090'
+          layer_var: 'Fab drawing'
+          layers:
+            - layer: F.Cu
+              color: '#FFFFFF'
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: User.Drawings
+              color: '#000000'
+            - layer: User.Comments
+              color: '#808080'
+          monochrome: false
+        - sheet: AssTop
+          title: Assembly Top
+          layer_var: 'Assembly Top'
+          layers:
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: F.Cu
+              color: '#FFFFFF'
+            - layer: F.Paste
+              color: '#D4CAD8'
+            - layer: F.Fab
+              color: '#000080'
+              plot_footprint_values: false
+              sketch_pads_on_fab_layers: true
+            - layer: F.SilkS
+              color: '#626262'
+          monochrome: false
+        - sheet: AssBottom
+          title: Assembly Bottom
+          layer_var: 'Assembly Bottom'
+          layers:
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: B.Cu
+              color: '#FFFFFF'
+            - layer: B.Paste
+              color: '#D4CAD8'
+            - layer: B.Fab
+              color: '#000080'
+              plot_footprint_values: false
+              sketch_pads_on_fab_layers: true
+            - layer: B.SilkS
+              color: '#626262'
+          mirror: true
+          monochrome: false
+      force_edge_cuts: true
+
+  - name: testPointFile
+    comment: "File with any testpoints noted"
+    type: bom
+    dir: output/test
+    options:
+      pre_transform: ['_kicost_rename', 'sep_pins']
+      exclude_filter: '_null'
+      dnf_filter: '_null'
+      format: 'XLSX'
+      output: '%f_Rev-%r-testpointReport.%x'
+      exclude_marked_in_sch: false
+      group_fields: []
+      sort_style: ref
+      use_aux_axis_as_origin: true
+      ignore_dnf: false
+      xlsx:
+        title: 'MVP Test point report'
+        logo: '${MVP_TEMPLATES}/mvp-logo.png'
+        logo_scale: 0.3
+        hide_pcb_info: true
+        hide_stats_info: true
+      csv:
+        hide_pcb_info: true
+        hide_stats_info: true
+      footprint_type_values: 'SMT,THRU,'
+      columns:
+        - field: Row
+          name: ''
+        - field: References
+          name: Source
+        - field: Net Name
+          name: Net
+        - field: Note
+          name: Label
+        - field: Footprint X
+          name: X-Loc
+        - field: Footprint Y
+          name: Y-Loc
+        - field: Footprint Type
+          name: Pad Type
+        - field: Footprint Side
+          name: Side
+        - field: Net Class
+
+  - name: step file
+    comment: step file for internal CAD
+    type: export_3d
+    dir: output/cad
+    options:
+      format: 'step'
+      output: '%f_Rev-%r-cad.%x'
+
+  - name: cad file
+    comment: gencad file for agility
+    type: gencad
+    dir: output/cad
+    options:
+      output: '%f_Rev-%r-cad.%x'
+
+
+
+  - name: conformalCoatDrawing
+    comment: "Drawing for where conformal coating should not be laid down."
+    type: pcb_print
+    dir: output
+    options:
+      output: '%f_Rev-%r-conformalCoatingDrawing.%x'
+      drill_marks: 'full'
+      via_color: '#D0D0D0'
+      colored_pads: true
+      pages:
+        - sheet: Fabrication
+          title: Fabrication Drawing
+          colored_holes: true
+          holes_color: '#909090'
+          layer_var: 'Fab drawing'
+          layers:
+            - layer: F.Cu
+              color: '#FFFFFF'
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: User.Drawings
+              color: '#000000'
+            - layer: User.Comments
+              color: '#808080'
+          monochrome: false
+        - sheet: ConformTop
+          title: Conformal Top
+          layer_var: 'Conformal Top'
+          layers:
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: conformalTop
+              color: '#10A0A010'
+              plot_footprint_values: false
+          monochrome: false
+        - sheet: ConformBottom
+          title: Conformal Bottom
+          layer_var: 'Conformal Bottom'
+          layers:
+            - layer: Edge.Cuts
+              color: '#FF8000'
+            - layer: conformalBack
+              color: '#10A0A010'
+              plot_footprint_values: false
+          monochrome: false
+
+
+# Renderings 
+
+  - name: 3d renderingtop
+    comment: 3d rendering for reference
+    type: blender_export
+    options:
+      point_of_view:
+        view: 'top'
+      pcb3d:
+        output: '%f_Rev-%r-topView.%x'
+    dir: output/rendering
+
+  - name: 3d renderingbot
+    comment: 3d rendering for reference
+    type: blender_export
+    options:
+      point_of_view:
+        view: 'bottom'
+      pcb3d:
+        output: '%f_Rev-%r-bottomView.%x'
+    dir: output/rendering
+
+  - name: 3d renderingAngle
+    comment: 3d rendering for reference
+    type: blender_export
+    options:
+      point_of_view:
+        rotate_x: 65
+        rotate_z: 30
+      pcb3d:
+        output: '%f_Rev-%r-angleView.%x'
+      outputs:
+        output: '%f_Rev-%r-angleView.%x'
+    dir: output/rendering
+    output_id: angle
+
+
+
+# Need some more work with the buildFabs script to get this working.
+  - name: PCBway
+    comment: Compress the gerbers for pcbway
+    type: compress
+    options:
+      format: 'ZIP'
+      output: '%f_Rev-%r-%i%I_%vfab.%x'
+      files:
+        - from_output: gerbers
+        - from_output: drill
