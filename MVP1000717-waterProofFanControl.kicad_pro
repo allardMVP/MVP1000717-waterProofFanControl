@@ -494,7 +494,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "MVPXXXXX.kicad_pro",
+    "filename": "MVP1000717-waterProofFanControl.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -649,6 +649,6 @@
   "text_variables": {
     "ENGINEER": "A. Allard",
     "MVP_REV": "A",
-    "PROJ_NUM": ""
+    "PROJ_NUM": "1000717"
   }
 }
