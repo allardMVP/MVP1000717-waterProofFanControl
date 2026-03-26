@@ -3276,6 +3276,12 @@
 		(uuid "708d297f-c2f7-4d9e-889b-5400892b4790")
 	)
 	(junction
+		(at 162.56 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0897cab8-936b-4c68-aedf-2b8e298f6d81")
+	)
+	(junction
 		(at 123.19 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3354,12 +3360,6 @@
 		(uuid "c5cd1d5c-9b28-4e94-a760-a1f15ab45f1c")
 	)
 	(junction
-		(at 154.94 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de692794-d34a-4941-9757-23901da01e90")
-	)
-	(junction
 		(at 207.01 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3384,6 +3384,16 @@
 	(no_connect
 		(at 184.15 109.22)
 		(uuid "fb0c9f11-107b-49ca-b845-66ab942863c5")
+	)
+	(wire
+		(pts
+			(xy 162.56 76.2) (xy 207.01 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f087c12-2948-48c1-bc85-c2a09a32350b")
 	)
 	(wire
 		(pts
@@ -3507,6 +3517,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 100.33) (xy 173.99 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55f67a6f-88b8-4eca-97c0-ac3910bbe60f")
+	)
+	(wire
+		(pts
 			(xy 154.94 81.28) (xy 149.86 81.28)
 		)
 		(stroke
@@ -3604,16 +3624,6 @@
 			(type default)
 		)
 		(uuid "7edfdf96-c828-40cf-a787-cd97cbefbc67")
-	)
-	(wire
-		(pts
-			(xy 207.01 45.72) (xy 154.94 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fcacc51-e413-499d-b3f9-3e9e2bce4b20")
 	)
 	(wire
 		(pts
@@ -3827,7 +3837,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 104.14) (xy 207.01 45.72)
+			(xy 207.01 104.14) (xy 207.01 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4657,7 +4667,7 @@
 	)
 	(symbol
 		(lib_id "0A_MVP_Power:+5V")
-		(at 173.99 104.14 0)
+		(at 173.99 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4666,7 +4676,7 @@
 		(fields_autoplaced yes)
 		(uuid "7523ff9a-2426-4202-8f7f-9cdfa84893ea")
 		(property "Reference" "#PWR08"
-			(at 173.99 107.95 0)
+			(at 173.99 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4675,7 +4685,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 173.99 99.06 0)
+			(at 173.99 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4683,7 +4693,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 104.14 0)
+			(at 173.99 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4692,7 +4702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 104.14 0)
+			(at 173.99 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4701,7 +4711,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +5V"
-			(at 173.99 104.14 0)
+			(at 173.99 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5818,7 +5828,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8eac0c82-c4e5-4aa7-96a4-931995d3813b")
+			(uuid "8eac0c82-c4e5-4aa7-96a4-931995d3813c")
 		)
 		(instances
 			(project "MVP1000717-waterProofFanControl"
@@ -6160,7 +6170,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2590173-613d-4c9c-ba14-6191edf4c7c1")
+			(uuid "d2590173-613d-4c9c-ba14-6191edf4c7c2")
 		)
 		(instances
 			(project "MVP1000717-waterProofFanControl"
