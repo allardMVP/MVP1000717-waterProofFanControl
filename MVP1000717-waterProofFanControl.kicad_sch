@@ -414,6 +414,218 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "02_MVP_Passives:R000050"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.54 1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0"
+				(at 3.048 -0.762 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "09_MVP_CHIP:RESC160X85X55L30N"
+				(at -1.016 -17.018 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0ohm 0603 1%"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigikeyPN" "P0.0GCT-ND"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Mfg" "Panasonic Electronic Components"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MfgPN" "ERJ-3GEY0R00V"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 13.716 -11.176 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Power" "1/10"
+				(at 18.034 -11.176 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Temperature" "-55~155"
+				(at 0 -13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MouserPN" "667-ERJ-3GEY0R00V"
+				(at 1.778 -20.574 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "0,0603,0ohm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "RESC160X85X55L30*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R000050_0_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 0.508 1.27) (xy 0 1.016) (xy -0.508 0.762) (xy 0 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.508) (xy 0.508 0.254) (xy 0 0) (xy -0.508 -0.254) (xy 0 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.508) (xy 0.508 -0.762) (xy 0 -1.016) (xy -0.508 -1.27) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R000050_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "03_MVP_Isolators:TI_ISO6521FDR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3276,19 +3488,13 @@
 		(uuid "708d297f-c2f7-4d9e-889b-5400892b4790")
 	)
 	(junction
-		(at 162.56 76.2)
+		(at 130.81 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0897cab8-936b-4c68-aedf-2b8e298f6d81")
+		(uuid "07d1d992-c731-46d4-b105-c52617b90a5d")
 	)
 	(junction
-		(at 123.19 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1292dd7f-9a12-4870-930c-de73de181546")
-	)
-	(junction
-		(at 93.98 86.36)
+		(at 95.25 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13c9cf8b-0cfb-45d5-97c1-55e35a570a2c")
@@ -3304,6 +3510,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c59376b-5b7f-4b7b-a983-4ecd1207f207")
+	)
+	(junction
+		(at 160.02 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3cad9e45-8257-4232-b6d3-1be66950cadb")
 	)
 	(junction
 		(at 148.59 45.72)
@@ -3348,22 +3560,34 @@
 		(uuid "a32d240e-ea76-4e2e-ba22-c83b223dd7a7")
 	)
 	(junction
+		(at 106.68 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aed0a032-9821-4a05-b2b0-e8702bc61970")
+	)
+	(junction
 		(at 204.47 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4e43a7d-3e38-401f-ba1a-120fb23c7fec")
 	)
 	(junction
-		(at 130.81 45.72)
+		(at 95.25 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c5cd1d5c-9b28-4e94-a760-a1f15ab45f1c")
+		(uuid "e208b5be-5164-4679-b0e6-5aca25957fc3")
 	)
 	(junction
 		(at 207.01 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f153c691-4ae7-4553-bb9d-270182d5cb12")
+	)
+	(junction
+		(at 123.19 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3c2289a-661c-40e5-8caa-fbec627f4d5d")
 	)
 	(no_connect
 		(at 184.15 111.76)
@@ -3387,13 +3611,23 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 76.2) (xy 207.01 76.2)
+			(xy 157.48 81.28) (xy 157.48 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1f087c12-2948-48c1-bc85-c2a09a32350b")
+		(uuid "0c03d171-6fab-417a-957a-a95cc0cd9a3e")
+	)
+	(wire
+		(pts
+			(xy 123.19 88.9) (xy 123.19 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13482a9e-0204-48f6-9d5c-6122f33cf40e")
 	)
 	(wire
 		(pts
@@ -3407,7 +3641,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 76.2) (xy 91.44 76.2)
+			(xy 95.25 76.2) (xy 91.44 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3427,13 +3661,33 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 81.28) (xy 109.22 81.28)
+			(xy 160.02 88.9) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a5150bf-5c3d-44d2-bd08-811aa4689237")
+	)
+	(wire
+		(pts
+			(xy 91.44 81.28) (xy 106.68 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2b90dcde-7a7b-468a-a4bc-05f00a94453f")
+	)
+	(wire
+		(pts
+			(xy 106.68 81.28) (xy 109.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3031b702-8f27-40b3-a79e-7ba54d5e0121")
 	)
 	(wire
 		(pts
@@ -3487,16 +3741,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 76.2) (xy 162.56 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48d5883b-fcd2-4b71-9b2f-871db444b33f")
-	)
-	(wire
-		(pts
 			(xy 184.15 104.14) (xy 182.88 104.14)
 		)
 		(stroke
@@ -3524,6 +3768,16 @@
 			(type default)
 		)
 		(uuid "55f67a6f-88b8-4eca-97c0-ac3910bbe60f")
+	)
+	(wire
+		(pts
+			(xy 157.48 88.9) (xy 123.19 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aeb6ac2-0746-4e3e-9be8-b4c978dbc1e7")
 	)
 	(wire
 		(pts
@@ -3557,7 +3811,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 76.2) (xy 162.56 76.2)
+			(xy 149.86 76.2) (xy 160.02 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3577,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 91.44) (xy 123.19 88.9)
+			(xy 123.19 53.34) (xy 123.19 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3617,6 +3871,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 90.17) (xy 95.25 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b216768-3fc6-42f6-aef8-69acce91790c")
+	)
+	(wire
+		(pts
 			(xy 173.99 119.38) (xy 204.47 119.38)
 		)
 		(stroke
@@ -3627,7 +3891,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 48.26) (xy 123.19 53.34)
+			(xy 123.19 45.72) (xy 123.19 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3657,13 +3921,13 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 53.34) (xy 123.19 88.9)
+			(xy 160.02 76.2) (xy 160.02 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8fbf252d-5b8b-4784-8df5-ef87955832c2")
+		(uuid "9327e387-720d-436e-97ec-63bac13579f7")
 	)
 	(wire
 		(pts
@@ -3687,6 +3951,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 90.17) (xy 97.79 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982ec0c5-dd2e-441c-b6df-0249806592cd")
+	)
+	(wire
+		(pts
 			(xy 91.44 78.74) (xy 101.6 78.74)
 		)
 		(stroke
@@ -3694,6 +3968,26 @@
 			(type default)
 		)
 		(uuid "9c1de470-a819-4af7-9c7b-fad2b19cbe7e")
+	)
+	(wire
+		(pts
+			(xy 106.68 90.17) (xy 106.68 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c802962-40b9-43e6-b0a4-d291a44e084a")
+	)
+	(wire
+		(pts
+			(xy 113.03 45.72) (xy 123.19 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e4e303e-1e4a-4e32-b660-276679d2a521")
 	)
 	(wire
 		(pts
@@ -3717,7 +4011,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 86.36) (xy 93.98 87.63)
+			(xy 95.25 96.52) (xy 95.25 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3737,13 +4031,13 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 88.9) (xy 170.18 88.9)
+			(xy 160.02 76.2) (xy 207.01 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3ae8aab-e1e1-4f59-86bb-743cb6d98600")
+		(uuid "a776ae66-b579-4da1-97ee-018d2df3a2c1")
 	)
 	(wire
 		(pts
@@ -3797,7 +4091,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 76.2) (xy 93.98 86.36)
+			(xy 95.25 76.2) (xy 95.25 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3817,6 +4111,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 81.28) (xy 157.48 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3de3d99-0f67-4b19-b3c8-a3518941e836")
+	)
+	(wire
+		(pts
+			(xy 130.81 48.26) (xy 130.81 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c95d8951-9a90-4f16-9884-e852eedd465b")
+	)
+	(wire
+		(pts
 			(xy 170.18 123.19) (xy 170.18 119.38)
 		)
 		(stroke
@@ -3824,16 +4138,6 @@
 			(type default)
 		)
 		(uuid "d0988b42-af01-4ffa-837d-1c47090c32d9")
-	)
-	(wire
-		(pts
-			(xy 113.03 48.26) (xy 123.19 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1625a6f-2c45-4170-8870-539cfe7be896")
 	)
 	(wire
 		(pts
@@ -3897,6 +4201,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 90.17) (xy 106.68 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2ea4785-dc12-4116-b778-cb7c42d71517")
+	)
+	(wire
+		(pts
 			(xy 69.85 71.12) (xy 69.85 69.85)
 		)
 		(stroke
@@ -3904,16 +4218,6 @@
 			(type default)
 		)
 		(uuid "eb0eea2a-9a2c-4824-9c02-ba486906639e")
-	)
-	(wire
-		(pts
-			(xy 113.03 45.72) (xy 130.81 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ede6ce04-6e4e-49ad-98de-409b538daf5e")
 	)
 	(wire
 		(pts
@@ -3927,13 +4231,13 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 81.28) (xy 170.18 81.28)
+			(xy 113.03 48.26) (xy 130.81 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f1c35736-7695-42fa-911e-1239a3cc180c")
+		(uuid "f1b056b2-a866-4232-b282-06cac316c245")
 	)
 	(label "fanPWM"
 		(at 170.18 83.82 180)
@@ -3956,7 +4260,7 @@
 		(uuid "40b1406a-a5c0-4899-8de9-e9f889c2c5fe")
 	)
 	(label "fan_PWR"
-		(at 158.75 76.2 0)
+		(at 157.48 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5457,7 +5761,7 @@
 	)
 	(symbol
 		(lib_id "0A_MVP_Power:GND_LOGIC")
-		(at 93.98 87.63 0)
+		(at 95.25 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5466,7 +5770,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa466c55-8338-4f90-8da0-18083da33f75")
 		(property "Reference" "#PWR05"
-			(at 93.98 93.98 0)
+			(at 95.25 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5475,7 +5779,7 @@
 			)
 		)
 		(property "Value" "GND_LOGIC"
-			(at 93.98 92.71 0)
+			(at 95.25 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5483,7 +5787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 87.63 0)
+			(at 95.25 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5492,7 +5796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 87.63 0)
+			(at 95.25 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5501,7 +5805,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 93.98 87.63 0)
+			(at 95.25 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5840,6 +6144,137 @@
 		)
 	)
 	(symbol
+		(lib_id "02_MVP_Passives:R000050")
+		(at 100.33 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1e14a83-4889-413f-86ec-1a9439cbe8b7")
+		(property "Reference" "R2"
+			(at 100.33 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 100.33 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "09_MVP_CHIP:RESC160X85X55L30N"
+			(at 117.348 91.186 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "0ohm 0603 1%"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigikeyPN" "P0.0GCT-ND"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mfg" "Panasonic Electronic Components"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MfgPN" "ERJ-3GEY0R00V"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 111.506 76.454 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power" "1/10"
+			(at 111.506 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" "-55~155"
+			(at 113.538 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MouserPN" "667-ERJ-3GEY0R00V"
+			(at 120.904 88.392 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c7520a3-8d4f-4126-8e5b-09a165d17dd0")
+		)
+		(pin "2"
+			(uuid "30d181d8-199d-437c-bf5c-e7c255ad03b3")
+		)
+		(instances
+			(project "MVP1000717-waterProofFanControl"
+				(path "/2a4fa482-1a74-4a31-9db3-c036e65cca5a"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "09_MVP_Mechanical:MountingHole")
 		(at 220.98 158.75 0)
 		(unit 1)
@@ -6116,7 +6551,7 @@
 	)
 	(symbol
 		(lib_id "0A_MVP_Power:PWR_FLAG")
-		(at 93.98 86.36 90)
+		(at 95.25 96.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6125,7 +6560,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6e79e44-2348-4196-ac7a-eb7ee1041a9d")
 		(property "Reference" "#FLG02"
-			(at 92.075 86.36 0)
+			(at 93.345 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6134,7 +6569,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 90.17 86.3599 90)
+			(at 91.44 96.5199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6143,7 +6578,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 86.36 0)
+			(at 95.25 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6152,7 +6587,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 93.98 86.36 0)
+			(at 95.25 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6161,7 +6596,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 93.98 86.36 0)
+			(at 95.25 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
