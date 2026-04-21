@@ -266,7 +266,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "${MVP_REV}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -535,13 +535,14 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
     "net_colors": null,
     "netclass_assignments": null,
@@ -672,7 +673,7 @@
       {
         "filename": "MVP1000717-waterProofFanControl.kicad_sch",
         "name": "MVP1000717-waterProofFanControl",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "2a4fa482-1a74-4a31-9db3-c036e65cca5a"
       }
     ],
     "used_designators": "",
@@ -681,7 +682,7 @@
   "sheets": [
     [
       "2a4fa482-1a74-4a31-9db3-c036e65cca5a",
-      "Root"
+      "MVP1000717-waterProofFanControl"
     ]
   ],
   "text_variables": {
