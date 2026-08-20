@@ -43,3 +43,4 @@ fp-info-cache
 
 # anything in the archive folder should be ignored as well
 archive/*
+*.step
